@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>RuangKarya — Identitas Visual & Website Modern untuk UMKM</title>
+  <meta
+    name="description"
+    content="RuangKarya adalah studio kreatif yang membantu UMKM membangun identitas visual dan website modern yang rapi dan mudah digunakan."
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Navigasi Atas -->
+  <header class="navbar">
+    <div class="container navbar__inner">
+      <a href="index.html" class="brand" aria-label="RuangKarya Beranda">
+        <svg class="brand__mark" viewBox="0 0 36 36" fill="none" aria-hidden="true">
+          <rect width="36" height="36" rx="9" fill="#1E3A5F" />
+          <path d="M10 25V11H18.5C21.5 11 23.5 12.8 23.5 15.5C23.5 17.8 22 19.4 19.6 19.8L24.5 25H20.4L16 20.1H13.2V25H10ZM13.2 17.4H18.1C19.6 17.4 20.4 16.6 20.4 15.5C20.4 14.3 19.6 13.6 18.1 13.6H13.2V17.4Z" fill="#FFFFFF" />
+          <circle cx="26.5" cy="11.5" r="3" fill="#F59E0B" />
+        </svg>
+        <span>RuangKarya</span>
+      </a>
+
+      <button
+        type="button"
+        class="nav-toggle"
+        aria-label="Buka menu navigasi"
+        aria-expanded="false"
+        aria-controls="navMenu"
+      >
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+          <line x1="4" y1="7" x2="20" y2="7" />
+          <line x1="4" y1="12" x2="20" y2="12" />
+          <line x1="4" y1="17" x2="20" y2="17" />
+        </svg>
+      </button>
+
+      <nav class="navbar__right" id="navMenu" aria-label="Navigasi utama">
+        <ul class="nav-links">
+          <li><a href="index.html" class="nav-link nav-link--active" aria-current="page">Beranda</a></li>
+          <li><a href="layanan.html" class="nav-link">Layanan</a></li>
+          <li><a href="kontak.html" class="nav-link">Kontak</a></li>
+        </ul>
+        <a href="kontak.html" class="btn btn--accent btn--sm">Konsultasi Gratis</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="container hero__grid">
+        <div class="hero__content">
+          <span class="eyebrow">Studio Kreatif untuk UMKM</span>
+          <h1 class="hero__title">Tampilan Bisnis yang Rapi, Modern, dan Siap Dipercaya.</h1>
+          <p class="hero__subtitle">
+            RuangKarya membantu UMKM membangun identitas visual dan website modern yang rapi, profesional, dan mudah digunakan oleh pelanggan Anda.
+          </p>
+          <div class="hero__actions">
+            <a href="kontak.html" class="btn btn--accent">Mulai Proyek Anda</a>
+            <a href="layanan.html" class="btn btn--outline">Lihat Layanan</a>
+          </div>
+        </div>
+
+        <!-- Visual Pendukung -->
+        <div class="hero__visual" aria-label="Pratinjau konsep identitas visual dan website RuangKarya">
+          <svg viewBox="0 0 460 340" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Ilustrasi antarmuka website dan palet merek UMKM">
+            <!-- Latar bingkai jendela browser -->
+            <rect width="460" height="340" rx="14" fill="#F8FAFC" />
+            <rect x="0.5" y="0.5" width="459" height="339" rx="13.5" stroke="#E2E8F0" />
+
+            <!-- Bar atas browser -->
+            <path d="M0 14C0 6.26801 6.26801 0 14 0H446C453.732 0 460 6.26801 460 14V40H0V14Z" fill="#FFFFFF" />
+            <line x1="0" y1="40" x2="460" y2="40" stroke="#E2E8F0" />
+            <circle cx="22" cy="20" r="4.5" fill="#CBD5E1" />
+            <circle cx="38" cy="20" r="4.5" fill="#CBD5E1" />
+            <circle cx="54" cy="20" r="4.5" fill="#CBD5E1" />
+            <rect x="130" y="12" width="200" height="16" rx="8" fill="#F1F5F9" />
+
+            <!-- Konten mockup halaman web -->
+            <rect x="28" y="64" width="76" height="14" rx="7" fill="#1E3A5F" fill-opacity="0.12" />
+            <rect x="28" y="92" width="210" height="18" rx="5" fill="#1E3A5F" />
+            <rect x="28" y="118" width="168" height="14" rx="4" fill="#1E3A5F" fill-opacity="0.7" />
+            <rect x="28" y="148" width="190" height="9" rx="4.5" fill="#94A3B8" fill-opacity="0.55" />
+            <rect x="28" y="164" width="150" height="9" rx="4.5" fill="#94A3B8" fill-opacity="0.45" />
+
+            <!-- Tombol CTA dalam mockup -->
+            <rect x="28" y="192" width="112" height="32" rx="7" fill="#F59E0B" />
+            <rect x="48" y="205" width="72" height="6" rx="3" fill="#0F172A" />
+
+            <!-- Kartu identitas visual di sebelah kanan -->
+            <rect x="266" y="64" width="166" height="160" rx="12" fill="#FFFFFF" stroke="#E2E8F0" />
+            <rect x="282" y="80" width="134" height="72" rx="8" fill="#1E3A5F" />
+            <circle cx="349" cy="116" r="18" fill="#F59E0B" />
+            <path d="M342 116L347 121L357 111" stroke="#0F172A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+
+            <!-- Palet warna dalam kartu -->
+            <rect x="282" y="166" width="38" height="16" rx="4" fill="#1E3A5F" />
+            <rect x="326" y="166" width="38" height="16" rx="4" fill="#F59E0B" />
+            <rect x="370" y="166" width="46" height="16" rx="4" fill="#E2E8F0" />
+            <rect x="282" y="194" width="96" height="8" rx="4" fill="#CBD5E1" />
+
+            <!-- 3 Kartu mini di bagian bawah -->
+            <rect x="28" y="246" width="126" height="68" rx="10" fill="#FFFFFF" stroke="#E2E8F0" />
+            <rect x="42" y="262" width="22" height="22" rx="6" fill="#1E3A5F" fill-opacity="0.12" />
+            <rect x="42" y="294" width="84" height="7" rx="3.5" fill="#64748B" fill-opacity="0.5" />
+
+            <rect x="167" y="246" width="126" height="68" rx="10" fill="#FFFFFF" stroke="#E2E8F0" />
+            <rect x="181" y="262" width="22" height="22" rx="6" fill="#F59E0B" fill-opacity="0.22" />
+            <rect x="181" y="294" width="84" height="7" rx="3.5" fill="#64748B" fill-opacity="0.5" />
+
+            <rect x="306" y="246" width="126" height="68" rx="10" fill="#FFFFFF" stroke="#E2E8F0" />
+            <rect x="320" y="262" width="22" height="22" rx="6" fill="#1E3A5F" fill-opacity="0.12" />
+            <rect x="320" y="294" width="84" height="7" rx="3.5" fill="#64748B" fill-opacity="0.5" />
+          </svg>
+        </div>
+      </div>
+    </section>
+
+    <!-- Ringkasan Keunggulan -->
+    <section class="section section--surface" aria-labelledby="keunggulan-judul">
+      <div class="container">
+        <div class="section-header section-header--center">
+          <span class="eyebrow">Mengapa RuangKarya</span>
+          <h2 class="section-title" id="keunggulan-judul">Dirancang Sederhana untuk Hasil Maksimal</h2>
+          <p class="section-subtitle">
+            Setiap karya kami disusun agar brand Anda tampil konsisten dan pelanggan langsung memahami nilai produk Anda.
+          </p>
+        </div>
+
+        <div class="grid-3">
+          <article class="card">
+            <div class="card__icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="3" y="3" width="7" height="7" rx="1.5" />
+                <rect x="14" y="3" width="7" height="7" rx="1.5" />
+                <rect x="3" y="14" width="7" height="7" rx="1.5" />
+                <path d="M14 17.5h7M17.5 14v7" />
+              </svg>
+            </div>
+            <h3 class="card__title">Identitas Visual Konsisten</h3>
+            <p class="card__text">
+              Logo, palet warna, dan panduan gaya yang selaras sehingga usaha Anda mudah dikenali di kemasan, media sosial, maupun website.
+            </p>
+          </article>
+
+          <article class="card">
+            <div class="card__icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="2" y="4" width="20" height="14" rx="2" />
+                <path d="M8 20h8M12 18v2" />
+                <path d="M7 10l3 3 6-6" />
+              </svg>
+            </div>
+            <h3 class="card__title">Website Ringan &amp; Responsif</h3>
+            <p class="card__text">
+              Tampilan bersih yang cepat diakses dan nyaman dibuka dari ponsel maupun desktop, memudahkan calon pembeli menghubungi Anda.
+            </p>
+          </article>
+
+          <article class="card">
+            <div class="card__icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="12" r="9" />
+                <polyline points="12 7 12 12 15.5 14" />
+              </svg>
+            </div>
+            <h3 class="card__title">Proses Jelas &amp; Tepat Waktu</h3>
+            <p class="card__text">
+              Alur kerja terstruktur khusus untuk pelaku UMKM—tanpa istilah teknis yang membingungkan dan dengan jadwal pengerjaan yang pasti.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Bagian Penutup (CTA Banner) -->
+    <section class="section">
+      <div class="container">
+        <div class="cta-banner">
+          <div class="cta-banner__content">
+            <h2 class="cta-banner__title">Siap Membuat Brand UMKM Anda Tampil Lebih Meyakinkan?</h2>
+            <p class="cta-banner__text">
+              Diskusikan kebutuhan identitas visual atau website bisnis Anda bersama tim kami. Sesi konsultasi awal gratis tanpa komitmen.
+            </p>
+          </div>
+          <a href="kontak.html" class="btn btn--accent">Hubungi Kami Sekarang</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <a href="index.html" class="brand">
+        <svg class="brand__mark" viewBox="0 0 36 36" fill="none" aria-hidden="true">
+          <rect width="36" height="36" rx="9" fill="#1E3A5F" />
+          <path d="M10 25V11H18.5C21.5 11 23.5 12.8 23.5 15.5C23.5 17.8 22 19.4 19.6 19.8L24.5 25H20.4L16 20.1H13.2V25H10ZM13.2 17.4H18.1C19.6 17.4 20.4 16.6 20.4 15.5C20.4 14.3 19.6 13.6 18.1 13.6H13.2V17.4Z" fill="#FFFFFF" />
+          <circle cx="26.5" cy="11.5" r="3" fill="#F59E0B" />
+        </svg>
+        <span>RuangKarya</span>
+      </a>
+
+      <ul class="footer__links">
+        <li><a href="index.html" class="footer__link">Beranda</a></li>
+        <li><a href="layanan.html" class="footer__link">Layanan</a></li>
+        <li><a href="kontak.html" class="footer__link">Kontak</a></li>
+      </ul>
+
+      <p class="footer__copy">&copy; 2026 RuangKarya. Seluruh hak cipta dilindungi.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
