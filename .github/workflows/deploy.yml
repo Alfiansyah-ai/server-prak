@@ -1,0 +1,37 @@
+
+name: Deploy On-Premise
+
+on:
+  push:
+    branches:
+      - main
+
+jobs:
+  deploy:
+    name: Deploy to Apache Server
+    runs-on: [self-hosted, linux, x64]
+    timeout-minutes: 5
+
+    steps:
+      - name: Pull Latest Code
+        shell: bash
+        working-directory: /var/www/html/server-prak
+        run: |
+          set -euo pipefail
+          git pull --ff-only origin main
+
+      - name: Check Deployment
+        shell: bash
+        working-directory: /var/www/html/server-prak
+        run: |
+          set -euo pipefail
+
+          echo "Commit yang sedang digunakan:"
+          git log -1 --oneline
+
+          echo "Memeriksa website Apache:"
+          curl --fail --silent --show-error --head \
+            -H "Host: server10.my.id" \
+            http://127.0.0.1/
+
+          echo "Deployment berhasil!"
