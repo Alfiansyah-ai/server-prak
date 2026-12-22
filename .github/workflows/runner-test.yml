@@ -1,0 +1,19 @@
+name: Test Self Hosted Runner
+
+on:
+  workflow_dispatch:
+
+jobs:
+  test-runner:
+    runs-on: [self-hosted, linux, x64]
+
+    steps:
+      - name: Test Runner
+        run: |
+          echo "GitHub Actions Runner berhasil!"
+          echo "Hostname:"
+          hostname
+          echo "User:"
+          whoami
+          echo "Operating System:"
+          uname -a
